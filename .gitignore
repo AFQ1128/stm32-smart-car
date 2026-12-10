@@ -1,0 +1,22 @@
+# 编译输出
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.su
+*.a
+
+# 本机配置
+.vscode/
+.idea/
+CMakeUserPresets.json
+
+# 系统文件
+Thumbs.db
+.DS_Store
