@@ -44,12 +44,28 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
-    Core/Src/chapter-1.c
-    Core/Src/chapter-2.c
+    BSP/bsp_encoder.c
+    BSP/bsp_motor.c
+    BSP/bsp_servo.c
+    BSP/bsp_uart.c
+    BSP/bsp_ultrasonic.c
+    Components/filter.c
+    Components/pid.c
+    Components/protocol.c
+    Components/ring_buffer.c
+    Components/trajectory.c
+    Application/app_control.c
+    Application/app_main.c
+    Application/app_monitor.c
+    Application/app_motor.c
+    Application/app_sensor.c
 )
 
 # Add include paths
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
+    BSP
+    Components
+    Application
     # Add user defined include paths
 )
 
